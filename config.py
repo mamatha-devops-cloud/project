@@ -1,1 +1,5 @@
-this this dev file
+ <<<<<<< HEAD
+Dev configuration
+=======
+Test config
+>>>>>>> testthis this dev file
